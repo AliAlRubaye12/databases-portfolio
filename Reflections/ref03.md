@@ -35,7 +35,8 @@ In the stretcher task, the same report took 10 ms as `GROUP BY` and 8 seconds as
 
 **Who did you work with, what did you learn from them, and what did you give back?**
 
-My pod: Sandali and Felix. <add what you did together in Module 3, and what the neighbouring pod from Task C showed you>
+My pod: Sandali and Felix. I compared my results with Felix's portfolio: the same index effects showed up on his laptop (the single-day lookup about 19× faster for both of us, and the order-line index slowing the dashboard for both).
+<add what you did together in class, and what the neighbouring pod from Task C showed you>
 
 ## How did you verify AI suggestions?
 

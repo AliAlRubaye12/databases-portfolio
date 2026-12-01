@@ -34,7 +34,8 @@ DuckDB ran the normal query 7× faster than SQLite's best — maybe a faster eng
 
 **Who did you work with, what did you learn from them, and what did you give back?**
 
-<add your pod mates and the exchanges with the nearest pod here>
+My pod: Sandali and Felix. Comparing with Felix taught me something: his normalized storage was half of mine, because I had counted the indexes and he had not. A number has to say what it includes.
+<add the exchanges with the nearest pod here>
 
 ## How did you verify AI suggestions?
 

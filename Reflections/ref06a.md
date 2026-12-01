@@ -34,7 +34,8 @@ Worth telling the instructor: the monthly query in the workbook needs a differen
 
 **Who did you work with, what did you learn from them, and what did you give back?**
 
-<add your pod mates and the discussions with the nearest pod here>
+My pod: Sandali and Felix. Felix's Parquet file was the same size as mine (2.39 vs 2.40 MB), and his boundary numbers almost matched mine. His monthly SQLite time looked like the buggy workbook version, so I want to check that with him.
+<add the discussions with the nearest pod here>
 
 ## How did you verify AI suggestions?
 

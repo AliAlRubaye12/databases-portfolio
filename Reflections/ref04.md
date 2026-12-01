@@ -34,7 +34,8 @@ Also: the audit trigger logs an update even when the value did not change (1.4 â
 
 **Who did you work with, what did you learn from them, and what did you give back?**
 
-<add your pod mates and the pod from Task B here>
+My pod: Sandali and Felix. Felix's trigger benchmark (+77%) confirmed mine (+64%) on a different laptop, and his step-by-step screenshots showed me a better way to keep evidence.
+<add what the pod from Task B told you>
 
 ## How did you verify AI suggestions?
 

@@ -33,7 +33,8 @@ The lost update: two writers both added +1, and the counter only went up by one.
 
 **Who did you work with, what did you learn from them, and what did you give back?**
 
-<add your pod mates, the server session in class, and the pod that questioned your decision record>
+My pod: Sandali and Felix. Felix documented the class server session: when the lecturer stopped the server, pgweb lost the connection. His shelve test showed the same pattern as mine, only slower to write.
+<add what you saw yourself in the server session, and the pod that questioned your decision record>
 
 ## How did you verify AI suggestions?
 
