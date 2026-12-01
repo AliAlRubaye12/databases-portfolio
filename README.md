@@ -11,7 +11,7 @@ Author: Ali Al Rubaye ([@AliAlRubaye12](https://github.com/AliAlRubaye12))
 
 My Task Pod:
 - Sandali, [portfolio link](https://github.com/SANDYstm/databases-portfolio-1)
-- Felix, _(portfolio link to add)_
+- Felix Kofie Tamakloe, [portfolio link](https://github.com/Kofitama05/databases-port1)
 
 Our Project Team (two pods merged) for the final project:
 - <name>, [portfolio link](https://github.com/USERNAME/databases-portfolio)

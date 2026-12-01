@@ -49,6 +49,8 @@ See [study-log.md](study-log.md): the four Task B sketches with a `CREATE TABLE`
 LLM answers each verified against `legacy.db`, and remarkable findings.
 _(Still to add: the other pod's feedback on our proposed points, after the pod pairing.)_
 
+**My pod mate Felix's version:** [Felix's Module 2](https://github.com/Kofitama05/databases-port1/blob/main/Module02/README.md) has hand-drawn sketches for all four Task B cases and also covers both stretchers I did not do — the inheritance models ([`inheritance.md`](https://github.com/Kofitama05/databases-port1/blob/main/Module02/inheritance.md)) and the Mermaid lab ([`mermaid-lab.md`](https://github.com/Kofitama05/databases-port1/blob/main/Module02/mermaid-lab.md)).
+
 <a id="task-1"></a>
 ## Task 1 — Reconstruct the ER model
 
