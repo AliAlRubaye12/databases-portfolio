@@ -243,6 +243,18 @@ ORDER BY late_orders DESC;
 
 **The report itself is suspicious:** all 400 customers with late orders have **exactly 30** each (and 1,600 have none) — the generator's `x % 5` and `x % 2000` line up. `ORDER BY late_orders DESC` therefore orders 400 ties: the "top customers" list is arbitrary.
 
+## Cross-check with my pod mate Felix
+
+Felix ran the same lab on his own laptop — [his Module 3](https://github.com/Kofitama05/databases-port1/blob/main/Module03/README.md). Comparing our documented results:
+
+| finding | mine | Felix's |
+|---|---|---|
+| single-day lookup with the date index | 4.28 → 0.24 ms (≈18×) | 5.71 → 0.29 ms (≈19.6×) |
+| `ix_orderline_order` and the dashboard | plan changes, **9× slower** | plan changes, **slower** |
+| `date(ordered_on)` around the column | `SCAN`, index ignored | `SCAN`, index ignored |
+
+Two laptops, the same direction every time — so the results come from the query and the data, not from my machine. Felix also tested an index on `customer_id`, which I only tried later in Task 5.
+
 ## Reflection 3
 
 [Reflection 3](../Reflections/ref03.md)

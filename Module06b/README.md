@@ -62,7 +62,7 @@ The shared PostgreSQL server is only reachable in class, so this is the workbook
 - **Harder on a server:** the lost update does *not* go away. A server serializes conflicting writes, but a read in the app followed by a write is still a race — the fix is the same as in SQLite: do the increment inside one SQL statement (or lock the row).
 - **The failure mode a server adds:** the database becomes a separate thing that can be *down*. With SQLite there is no server to lose — if the program runs, the database runs.
 
-_Server session in class (pgweb): <add what you saw when two browsers updated the same row, and when the server was stopped>_
+**Server session in class (pgweb):** my pod mate Felix documented it: after the lecturer stopped the database server, pgweb lost its connection and nobody could log in again ([his Module 6b](https://github.com/Kofitama05/databases-port1/blob/main/Module06b/README.md)). That is exactly the failure mode above — the server can be *down*. _<add what you saw yourself in that session>_
 
 <a id="task-2"></a>
 ## Task 2 — The shape: JSON in SQLite
@@ -127,6 +127,18 @@ _Server session in class (pgweb): <add what you saw when two browsers updated th
 - **ACID** — SQLite in Task 1: the reader saw **0** while A's change was uncommitted (isolation); the double UPSERT ingest in Module 4 kept every row exactly once (atomicity + consistency).
 - **BASE** — the Parquet copy in 6a is *eventually consistent* with SQLite: after one price changed, `--check-only` reported a mismatch until the next refresh.
 - **CAP** — a partition only exists when data is distributed. SQLite on one machine has nothing to partition, so it can stay consistent *and* available. The Parquet copy is the closest thing here to an "AP" choice: always readable, possibly a day old.
+
+## Cross-check with my pod mate Felix
+
+From [Felix's Module 6b](https://github.com/Kofitama05/databases-port1/blob/main/Module06b/README.md):
+
+| finding | mine | Felix's |
+|---|---|---|
+| second writer during `BEGIN IMMEDIATE` | `database is locked` | `database is locked` |
+| shelve write / read, 20,000 sessions | 12.7 s / 0.23 s | **99.0 s** / 0.33 s |
+| SQLite write / read, 20,000 sessions | 0.07 s / 1.57 s | 0.07 s / 1.98 s |
+
+We both found the same pattern — shelve slow to write and faster to read, SQLite the other way round. Felix's shelve writes were 8× slower than mine. A likely reason, from what I found: on Python 3.14 shelve is SQLite underneath and commits after **every** write, so its speed depends heavily on the disk — but I have not tested that on his machine. The workbook was right to ask for orders of magnitude, not decimals.
 
 ## Project ticket
 

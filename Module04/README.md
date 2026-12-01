@@ -182,6 +182,19 @@ Script: [`task5.sql`](task5.sql) (scratch database) · output: [`task5-results.t
 **Why `AFTER` is the right default for the alarm:** it only runs once the row has passed every constraint and has its real id, so every alarm belongs to a reading that really exists.
 `BEFORE` is the right place for *rejecting* rows, like the time-order rule.
 
+## Cross-check with my pod mate Felix
+
+From [Felix's Module 4](https://github.com/Kofitama05/databases-port1/blob/main/Module04/README.md):
+
+| finding | mine | Felix's |
+|---|---|---|
+| alarm trigger cost, 10,000 inserts | 21.2 → 34.7 ms (**+64%**) | 48.7 → 86.3 ms (**+77%**) |
+| alarm at 2.7 mm/s, audit row after the update to 1.4 | ✅ | ✅ |
+| `BEFORE INSERT` instead of `AFTER` | alarm still written, but sees `reading_id = -1` | alarm still written, reading inserted |
+
+Both of us measured a clear trigger cost of roughly two thirds or more. Felix's absolute times are about twice mine — a different laptop — but the share the trigger adds is similar.
+Felix also kept screenshots of every step (trigger definitions, read-only tests), which is a good model for evidence I mostly kept as text files.
+
 ## Reflection 4
 
 [Reflection 4](../Reflections/ref04.md)

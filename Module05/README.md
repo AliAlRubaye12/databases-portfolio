@@ -155,6 +155,18 @@ Storage from `dbstat` (pages of the tables and their indexes): normalized 8,167,
 
 DuckDB is about **7× faster** on the normalized query than SQLite is on the denormalized one. A columnar, vectorized engine reads only the columns it needs and joins in batches — so for this workload it removes most of the reason for the report table. The table still halves DuckDB's time, but 16 ms is already fast enough for a dashboard that refreshes every 30 seconds.
 
+## Cross-check with my pod mate Felix
+
+From [Felix's Module 5](https://github.com/Kofitama05/databases-port1/blob/main/Module05/README.md):
+
+| finding | mine | Felix's |
+|---|---|---|
+| rows touched by one site update | 1 vs 4,000 | 1 vs 4,000 |
+| storage, normalized | 7,976 KB | **3,976 KB** |
+| storage, denormalized | 10,832 KB (table only) | 10,676 KB |
+
+**Why our normalized storage differs by 2×:** I counted the tables **and** their primary-key indexes; Felix's number matches the tables without those indexes. The difference, about 4 MB, is almost exactly the size of `job_part`'s two-column primary-key index. His number also matches the workbook's recap (≈ 4.1 MB). Neither is wrong — but a storage number has to say what it includes, and comparing with Felix is how I noticed.
+
 ## Reflection 5
 
 [Reflection 5](../Reflections/ref05.md)

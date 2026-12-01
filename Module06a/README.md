@@ -133,6 +133,22 @@ Summary        Total Time 0.0300 s   Data Read: 185.6 kB
 - **Intense track:** [`refresh.py`](refresh.py) with `--check` and `--check-only`; two idempotent runs, a caught stale copy, and the blind spot — [`refresh-results.txt`](refresh-results.txt).
 - **S2:** sorting by date lets DuckDB skip row groups: **17 / 17 → 2 / 17** scanned for one month ([`stretch.py`](stretch.py)).
 
+## Cross-check with my pod mate Felix
+
+From [Felix's Module 6a](https://github.com/Kofitama05/databases-port1/blob/main/Module06a/README.md):
+
+| finding | mine | Felix's |
+|---|---|---|
+| Parquet size | 2.40 MB | 2.39 MB |
+| zstd copy | 1.41 MB | 1.41 MB |
+| dashboard SQLite → DuckDB | 3,178 → 21.3 ms (149×) | 3,074 → 27.3 ms (113×) |
+| monthly report SQLite → DuckDB | 3,831 → 62.7 ms (61×, fixed SQL) | 2,528 → 74.1 ms (34×) |
+| 1,000 single inserts SQLite / DuckDB | 2.2 / 1,038 ms | 2.1 / 1,151 ms |
+| 1,000 lookups SQLite / DuckDB | 2.7 / 710 ms | 2.2 / 723 ms |
+
+Same file sizes, same direction everywhere, and the boundary numbers are almost identical.
+**One difference to check together:** Felix's monthly SQLite time (2,528 ms) is close to my run of the *workbook* SQL (2,601 ms) — the version where SQLite's `strftime` returns `NULL` and the report collapses to one month — and not to the corrected version (3,831 ms). If Felix used the workbook query unchanged, his SQLite monthly result may have the same bug. Worth comparing row counts (1,500 vs 50).
+
 ## Reflection 6a
 
 [Reflection 6a](../Reflections/ref06a.md)
