@@ -36,7 +36,7 @@ Worth telling the instructor: the contract in the workbook drops the `machine_na
 **Who did you work with, what did you learn from them, and what did you give back?**
 
 I shared our m:n diagram in the class Discord.
-The pairing with another pod (Task C) is still to do.
+For the pairing with another pod (Task C), we asked Trevor about his ER diagram. He explained it in detail, and we mainly agreed with his points.
 
 ## How did you verify AI suggestions?
 

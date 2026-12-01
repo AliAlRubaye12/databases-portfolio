@@ -199,6 +199,6 @@ mark each one ✅ agreed or ❓ disagreed, and add anything they taught us.
 4. **If a relationship needs its own data (date, parts), it becomes an entity.** That is why a maintenance job gets its own table.
 5. **SQLite only checks foreign keys after `PRAGMA foreign_keys = ON`.** Declaring them is not enough.
 
-From the other pod: _(add here)_
+**From the other pod:** we talked with **Trevor** from the neighbouring pod. He walked us through his ER diagram in detail and explained the solution behind each part. We mainly agreed with his points.
 
-Left open / disagreed: _(add here)_
+**Left open / disagreed:** nothing major — we mainly agreed.
