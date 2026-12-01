@@ -56,4 +56,6 @@ Full run, including the failure cases: [`refresh-results.txt`](refresh-results.t
 
 ## Exchanges with the nearest pod
 
-- _(to add after class)_
+- Discussed the race and the memo with **Trevor** (neighbouring pod).
+- **Stale or slow?** Trevor would rather have a **stale but fast** report — it is faster and easier to access. That supports the nightly refresh in my memo.
+- **Monthly row count:** Trevor had not checked whether his SQLite monthly report returned 1,500 rows or 50 (the `strftime` bug) — so it is still open whether his result is affected.

@@ -89,4 +89,4 @@ So "it runs in SQLite" does not mean "it is portable SQL" — worth knowing when
 <!-- Compare plans for the same query (check `sqlite3 --version` first), name the plan that surprised each pod most,
      and swap curiosities. Anything nobody could place goes to #sql-questions. -->
 
-- _(to add after the pod pairing)_
+- Compared a query plan with **Trevor** (neighbouring pod): our plans were **different** for the same query. I did not record which query or why — next time, write down both `sqlite3 --version` outputs and the indexes each of us had.

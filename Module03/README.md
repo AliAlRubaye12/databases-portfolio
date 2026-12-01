@@ -47,7 +47,7 @@ Generate a query with an **LLM**, then **verify** it: correctness, performance, 
 See [sql-notes.md](sql-notes.md): the plan safari with predictions next to the real plans, the algebra check,
 verified LLM answers, and the curiosities collection.
 
-**Task C — with a neighbouring pod:** _(still to do in class)_ — compare one plan with them (check `sqlite3 --version` first: mine is 3.53.4 in the shell, 3.53.1 in Python), name the plan that surprised each pod most, and swap curiosities. Bring: the `LIKE 'Bei%'` scan, the 9× slower dashboard after `ix_orderline_order`, and the correlated subquery that runs twice.
+**Task C — with a neighbouring pod:** I compared a query plan with **Trevor** from the neighbouring pod — we got a **different plan** for the same query. I did not note down which query or the reason; a different SQLite version (mine: 3.53.4 in the shell, 3.53.1 in Python) or different indexes are the first things to check next time.
 
 ## Setup
 

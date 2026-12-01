@@ -62,7 +62,7 @@ The shared PostgreSQL server is only reachable in class, so this is the workbook
 - **Harder on a server:** the lost update does *not* go away. A server serializes conflicting writes, but a read in the app followed by a write is still a race — the fix is the same as in SQLite: do the increment inside one SQL statement (or lock the row).
 - **The failure mode a server adds:** the database becomes a separate thing that can be *down*. With SQLite there is no server to lose — if the program runs, the database runs.
 
-**Server session in class (pgweb):** my pod mate Felix documented it: after the lecturer stopped the database server, pgweb lost its connection and nobody could log in again ([his Module 6b](https://github.com/Kofitama05/databases-port1/blob/main/Module06b/README.md)). That is exactly the failure mode above — the server can be *down*. _<add what you saw yourself in that session>_
+**Server session in class (pgweb):** my pod mate Felix documented it: after the lecturer stopped the database server, pgweb lost its connection and nobody could log in again ([his Module 6b](https://github.com/Kofitama05/databases-port1/blob/main/Module06b/README.md)). That is exactly the failure mode above — the server can be *down*. I was not in that session myself; Trevor from the neighbouring pod confirmed that the server was stopped.
 
 <a id="task-2"></a>
 ## Task 2 — The shape: JSON in SQLite
@@ -119,7 +119,7 @@ The shared PostgreSQL server is only reachable in class, so this is the workbook
 **If Kortmann could run only one engine:** **SQLite.** It already does the ingest, the metadata and the sessions with numbers to show for it.
 **What breaks first** is the two-year report: 3.2 s on 2 million rows with the best plan, **7.4 s** once someone adds the "wrong" index — and it grows with every month of history. That is the one workload where a measurement (149×) already justifies a second engine.
 
-**Defence with another pod:** _<the questions the other pod asked, and the one row we changed afterwards, with the reason>_
+**Defence with another pod:** I presented the record to **Trevor** from the neighbouring pod. We asked each other basically the same questions (the workbook's four: unmeasured rows, duplicated data, two writers at once, why a database and not spreadsheets). **No row was changed** afterwards.
 
 <a id="acid"></a>
 ## ACID, BASE, CAP — in the systems I actually ran
