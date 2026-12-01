@@ -2,7 +2,7 @@
 
 Course workbook: [Module 1 — Introduction and Local-First](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-databases-10d/modules/01-introduction-and-local-first.md)
 
-**What I plan to explore:** <one line in your own words — e.g. what you want to build or learn in this class>
+**What I plan to explore:** how to run and operate a database.
 
 ## Learning Goals
 
@@ -55,13 +55,13 @@ Take a first LLM-generated query, run it, and begin the habit that defines this 
 
 My answers from the "Who are U?" round:
 
-- Programming experience and languages:
+- Programming experience and languages: Python
 - Prior SQL:
 - Databases I have used:
-- Python:
+- Python: yes
 - Command line:
 - Git / GitHub:
-- Built a web app or run a server:
+- Built a web app or run a server: yes — my own website, [alialrubaye.de](https://alialrubaye.de)
 - **My expectations from this class:**
 
 ## My Task Pod
@@ -107,6 +107,9 @@ What our jigsaw found that the instructor's table missed:
 Small commits, each saying what changed — see the [commit history](https://github.com/AliAlRubaye12/databases-portfolio/commits/main).
 
 Who did what in our pod:
+
+- **Sandali** helped me install and use Zed.
+- **Felix** and I compared our results — see the cross-check sections in [Module 3](../Module03/README.md#cross-check-with-my-pod-mate-felix) to [Module 6b](../Module06b/README.md#cross-check-with-my-pod-mate-felix).
 
 <a id="task-3"></a>
 ## Task 3 — Toolchain with uv
