@@ -13,11 +13,7 @@ My Task Pod:
 - Sandali, [portfolio link](https://github.com/SANDYstm/databases-portfolio-1)
 - Felix Kofie Tamakloe, [portfolio link](https://github.com/Kofitama05/databases-port1)
 
-Our Project Team (two pods merged) for the final project:
-- <name>, [portfolio link](https://github.com/USERNAME/databases-portfolio)
-- <name>, [portfolio link](https://github.com/USERNAME/databases-portfolio)
-
-Our team final project repository is _(to be created)_.
+Our Project Team (two pods merged) for the final project: _(formed at the project kickoff — members and team repository to follow)_.
 
 My personal profile and expectations are [here](Module01/README.md#task-personal-profile).
 
